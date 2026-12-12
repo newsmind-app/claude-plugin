@@ -16,9 +16,10 @@ distinguishes "this page carries no feed" from "the publisher's own feed URL
 is serving a web page" from a publisher that blocks automated fetching, and
 those need different answers from the user. Some sites simply have no feed.
 
-`import_opml` takes an OPML document for a bulk move; `get_import_status`
-reports how it is going, since a large import continues after the call
-returns.
+`import_opml` takes an OPML document for a bulk move. Where cards show, the
+feeds are listed for the user to tick and nothing is imported until they
+press Import; the card then follows the import. `get_import_status` reports
+how it is going, since a large import continues after the call returns.
 
 ## Organising
 

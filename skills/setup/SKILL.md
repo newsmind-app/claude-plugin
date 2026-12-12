@@ -25,7 +25,9 @@ two routes:
 
 - **Import an OPML file** — `import_opml`. This is the fast path for anyone
   leaving another reader (Feedly, Inoreader, NetNewsWire, Reeder). Ask them
-  to export OPML from it and hand you the file.
+  to export OPML from it and attach the file. In ChatGPT and Claude the
+  feeds come back in a card where they tick what to bring; with no file in
+  the chat, or one over 100 feeds, the card lets them choose the file itself.
 - **Add feeds one at a time** — `subscribe_to_feed` accepts a feed URL *or*
   a site's homepage, and will discover the feed from the page.
 
