@@ -5,16 +5,15 @@ description: First-run help for Newsmind. Use when the user has just installed, 
 
 # Connecting Newsmind
 
-Newsmind is a hosted service. The plugin only points Claude Code at it —
-there is nothing to install locally and no API key to paste.
+Newsmind is a hosted service, and the plugin connects Claude to it. The user
+signs in once in the browser, and has nothing to copy or paste.
 
 ## First run
 
-1. Call any Newsmind tool (`get_account_info` is the cheapest). Claude Code
-   will open an OAuth sign-in in the browser the first time.
+1. Call any Newsmind tool (`get_account_info` is the cheapest). The first
+   time, Claude opens Newsmind's sign-in page in the browser.
 2. If the user has no account, sign-up and a 14-day trial start from that
-   same flow at https://newsmind.app — a card is collected, nothing is
-   charged during the trial.
+   same page — a card is collected, nothing is charged during the trial.
 3. Once connected, `get_account_info` returns the plan and feed count.
 
 ## Getting feeds in — do this before anything else
@@ -48,5 +47,5 @@ own feed URL is serving a web page", which are different problems.
 ## Plans
 
 Pro and Max, both with a 14-day trial. Max adds semantic search, a longer
-retention window and higher feed limits. Manage plans at
-https://newsmind.app/auth/account.
+retention window and higher feed limits. The user manages their plan on the
+account page of Newsmind's website.

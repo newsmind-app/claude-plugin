@@ -22,36 +22,21 @@ Claude Code.
   and export one whenever you want. Paste a homepage and Newsmind finds
   the feed itself.
 
-## Install
+## Getting started
 
-In claude.ai or the desktop app, **Customize > Plugins > Discover**. In
-Claude Code:
+Add Newsmind from **Customize > Plugins > Discover**, then ask Claude
+what's new in your feeds. The first time, Claude opens Newsmind's sign-in
+page in your browser, where you can also create an account.
 
-```
-/plugin install newsmind
-```
+Newsmind is a paid service with a 14-day trial; a card is collected at
+sign-up and nothing is charged during the trial.
 
-On first use Claude opens an OAuth sign-in at newsmind.app. Newsmind is a
-paid service with a 14-day trial; a card is collected at sign-up and
-nothing is charged during the trial.
+## What the plugin does
 
-## What's in this repository
-
-Configuration only. It declares Newsmind's remote MCP server and ships
-two skills. It installs no software and runs no code on your machine:
-no hooks, no agents, no `bin/`, no local server.
-
-```
-.claude-plugin/plugin.json   manifest
-.mcp.json                    points at https://newsmind.app/mcp
-skills/setup/                connecting, and getting the first feeds in
-skills/feed-housekeeping/    adding, organising and diagnosing feeds
-```
-
-## Authentication
-
-OAuth 2.0 with dynamic client registration. The plugin holds no
-credentials and this repository contains no secrets.
+It connects Claude to Newsmind's own server at https://newsmind.app/mcp and
+adds two skills: one for getting started and bringing your feeds in, and one
+for adding, organising and diagnosing feeds. That server is the only place
+it connects to, and everything runs there: nothing runs on your computer.
 
 ## Privacy
 
@@ -64,6 +49,6 @@ support@newsmind.app · https://newsmind.app/install
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). Applies to this configuration wrapper. The
+MIT — see [LICENSE](LICENSE). Applies to this plugin. The
 Newsmind service itself is proprietary and governed by
 https://newsmind.app/terms
