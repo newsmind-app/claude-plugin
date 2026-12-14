@@ -24,9 +24,9 @@ Claude Code.
 
 ## Getting started
 
-Add Newsmind from **Customize > Plugins > Discover**, then ask Claude
-what's new in your feeds. The first time, Claude opens Newsmind's sign-in
-page in your browser, where you can also create an account.
+Add Newsmind from **Plugins** in Claude's sidebar, then click **Connect**
+on its page. Claude opens Newsmind's sign-in page in your browser, where
+you can also create an account. Then ask Claude what's new in your feeds.
 
 Newsmind is a paid service with a 14-day trial; a card is collected at
 sign-up and nothing is charged during the trial.

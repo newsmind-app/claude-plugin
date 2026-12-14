@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "newsmind": {
+    "Newsmind": {
       "type": "http",
       "url": "https://newsmind.app/mcp"
     }

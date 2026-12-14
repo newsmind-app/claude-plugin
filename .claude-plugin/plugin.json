@@ -1,7 +1,7 @@
 {
   "name": "newsmind",
   "displayName": "Newsmind — RSS for your AI",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Your RSS feeds, readable by Claude. Subscribe to feeds, import OPML, search across everything you follow, and save watches that surface new matches automatically.",
   "author": {
     "name": "Newsmind",
