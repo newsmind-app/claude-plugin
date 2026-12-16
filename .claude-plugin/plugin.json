@@ -1,8 +1,8 @@
 {
   "name": "newsmind",
   "displayName": "Newsmind — RSS for your AI",
-  "version": "1.0.2",
-  "description": "Your RSS feeds, readable by Claude. Subscribe to feeds, import OPML, search across everything you follow, and save watches that surface new matches automatically.",
+  "version": "1.0.3",
+  "description": "Follow news sites, blogs and topics in Claude. Newsmind reads your RSS feeds so Claude can search your articles and summarize what's new, and it watches for the topics you care about.",
   "author": {
     "name": "Newsmind",
     "url": "https://newsmind.app"
